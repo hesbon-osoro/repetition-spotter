@@ -20,8 +20,8 @@
     "start": "next start"
   },
   "dependencies": {
-    "chart.js": "^4.6.1",
-    "dompurify": "^3.4.17",
+    "chart.js": "^4.6.2",
+    "dompurify": "^3.5.1",
     "mammoth": "^1.13.0",
     "marked": "^16.4.2",
     "next": "15.5.29",
