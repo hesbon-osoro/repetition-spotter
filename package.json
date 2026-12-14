@@ -20,9 +20,9 @@
     "start": "next start"
   },
   "dependencies": {
-    "chart.js": "^4.6.1",
-    "dompurify": "^3.4.17",
-    "mammoth": "^1.13.0",
+    "chart.js": "^4.6.3",
+    "dompurify": "^3.5.1",
+    "mammoth": "^1.13.1",
     "marked": "^16.4.2",
     "next": "15.5.29",
     "pdfjs-dist": "^6.5.438",
